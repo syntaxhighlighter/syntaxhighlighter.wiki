@@ -1,5 +1,3 @@
-# Package Status
-
 | Package | Build | DLs | Version |
 |---------|-------|-----|---------|
 | [brush-applescript](https://github.com/syntaxhighlighter/brush-applescript) | [![Build Status](https://travis-ci.org/syntaxhighlighter/brush-applescript.svg)](https://travis-ci.org/syntaxhighlighter/brush-applescript) | ![Downloads](https://img.shields.io/npm/dm/@alexgorbatchev/brush-applescript.svg) | ![Version](https://img.shields.io/npm/v/@alexgorbatchev/brush-applescript.svg) |
