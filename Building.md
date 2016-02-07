@@ -23,9 +23,13 @@ Available tasks
   help                                          Display this help text.
   setup-project                                 Sets up project for development. RUN THIS FIRST!
   setup-project:clone-repos                     Clones all repositories from SyntaxHighlighter GitHub organization
-  setup-project:link-node_modules-into-repos    Links `./node_modules` into every clonned repository
-  setup-project:link-repos-into-node_modules    Links every clonned repository into `./node_modules`
-  setup-project:unlink-repos-from-node_modules  Unlinks every clonned repository from `./node_modules`
+  setup-project:link-node_modules-into-repos    Links `./node_modules` into every cloned repository
+  setup-project:link-repos-into-node_modules    Links every cloned repository into `./node_modules`
+  setup-project:unlink-repos-from-node_modules  Unlinks every cloned repository from `./node_modules`
 ```
 
+**Use the `gulp setup-project` command to set up the project.** This will clone ALL of the repositories from [[https://github.com/syntaxhighlighter]] and place them into the `repos` subfolder. You are now ready to build your own distribution file.
 
+# Building `syntaxhighlighter.js`
+
+**Use the `guild build` command to make custom builds.**
