@@ -13,7 +13,7 @@ $ npm install
 There's a small number of build commands that is available:
 
 ```
-$ gulp help
+$ gulp --help
 
 Usage
   gulp [TASK] [OPTIONS...]
@@ -33,3 +33,31 @@ Available tasks
 # Building `syntaxhighlighter.js`
 
 **Use the `guild build` command to make custom builds.**
+
+```
+$ gulp build --help
+
+Options:
+  --brushes  Comma separated list of brush names or paths to be bundled.
+  --theme    Name or path of the CSS theme you want to use.
+  --output   Output folder for dist files.
+      [default: ".../syntaxhighlighter/dist"]
+  --help     Show help                                                 [boolean]
+
+Available brushes are "all" or applescript, as3, base, bash, coldfusion, cpp,
+csharp, css, delphi, diff, erlang, groovy, haxe, java, javafx, javascript, perl,
+php, plain, powershell, python, ruby, sass, scala, sql, swift, tap, typescript,
+vb, xml.
+
+You may also pass paths to brush JavaScript files and theme SASS files.
+```
+
+The `gulp build` command takes `--brushes` and `--theme` arguments.
+
+## --brushes
+
+`--brushes` takes a comma separated list of brushes that are currently located in the `repos` folder without the `brush-` prefix. In fact, the list of available brushes the the `--help` command prints is based on what is currently available in the `repos` folder.
+
+If you want `css` and `javascript`, you would pass `--brushes=css,javascript`. In this case, the build script would look for `repos/brush-css` and `repos/brush-javascript` folders.
+
+If a brush folder doesn't exist, the build script will try to resolve the `.js` file directly, which allows you to pass full file paths. For example `--brushes=/foo/bar/my-custom-brush.js,javascript`.
