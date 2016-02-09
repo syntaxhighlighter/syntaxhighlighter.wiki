@@ -52,8 +52,6 @@ vb, xml.
 You may also pass paths to brush JavaScript files and theme SASS files.
 ```
 
-The `gulp build` command takes `--brushes` and `--theme` arguments.
-
 ## --brushes
 
 `--brushes` takes a comma separated list of brushes. Here's how brush resolution works:
@@ -111,3 +109,7 @@ Examples:
 --theme=./my-theme.scss
 --theme=/full/path/to/my-theme.scss
 ```
+
+## --output
+
+By default all build files are places into the `./dist` folder. You can change that by supplying this option.
