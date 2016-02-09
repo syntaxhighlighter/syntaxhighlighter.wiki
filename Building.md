@@ -40,8 +40,10 @@ $ gulp build --help
 Options:
   --brushes  Comma separated list of brush names or paths to be bundled.
   --theme    Name or path of the CSS theme you want to use.
+  --compat   Will include v3 brush compatibility feature. See
+             http://bit.ly/1KCaUq6 for complete details.
   --output   Output folder for dist files.
-      [default: ".../syntaxhighlighter/dist"]
+    [default: ".../syntaxhighlighter/dist"]
   --help     Show help                                                 [boolean]
 
 Available brushes are "all" or applescript, as3, base, bash, coldfusion, cpp,
@@ -113,3 +115,7 @@ Examples:
 ## --output
 
 By default all build files are places into the `./dist` folder. You can change that by supplying this option.
+
+## --compat
+
+Specifying this flag will make SyntaxHighlighter v4 work with all existing v3 brushes out of the box, without bundling. See [[Migration Guide]] for more details
