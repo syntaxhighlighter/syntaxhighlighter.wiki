@@ -56,8 +56,34 @@ The `gulp build` command takes `--brushes` and `--theme` arguments.
 
 ## --brushes
 
-`--brushes` takes a comma separated list of brushes that are currently located in the `repos` folder without the `brush-` prefix. In fact, the list of available brushes the the `--help` command prints is based on what is currently available in the `repos` folder.
+`--brushes` takes a comma separated list of brushes. Here's how brush resolution works:
 
-If you want `css` and `javascript`, you would pass `--brushes=css,javascript`. In this case, the build script would look for `repos/brush-css` and `repos/brush-javascript` folders.
+```
+--brushes=X
 
-If a brush folder doesn't exist, the build script will try to resolve the `.js` file directly, which allows you to pass full file paths. For example `--brushes=/foo/bar/my-custom-brush.js,javascript`.
+1. IF X = `all`
+  a. BUNDLE repos/brush-*/brush.js
+  b. USE_SAMPLE repos/brush-*/sample.txt
+  c. STOP
+
+2. IF EXISTS repos/brush-X/brush.js
+  a. BUNDLE repos/brush-X/brush.js
+  b. USE_SAMPLE repos/brush-X/sample.txt
+  c. STOP
+
+3. IF EXISTS X
+  a. BUNDLE X
+  b. USE_SAMPLE DIR(X) + `/sample.txt`
+  c. STOP
+```
+
+Examples:
+
+```
+--brushes=all
+--brushes=css
+--brushes=css,javascript
+--brushes=./my-brush.js
+--brushes=/full/path/to/my-brush.js
+--brushes=/full/path/to/my-brush.js,css,javascript
+```
