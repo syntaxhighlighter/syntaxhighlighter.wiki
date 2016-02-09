@@ -87,3 +87,27 @@ Examples:
 --brushes=/full/path/to/my-brush.js
 --brushes=/full/path/to/my-brush.js,css,javascript
 ```
+
+## --theme
+
+`--theme` takes a single theme name. Here's how theme resolution works:
+
+```
+--theme=X
+
+1. IF EXISTS repos/theme-X/theme.scss
+  a. BUNDLE repos/theme-X/theme.scss
+  b. STOP
+
+1. IF EXISTS X
+  a. BUNDLE X
+  b. STOP
+```
+
+Examples:
+
+```
+--theme=default
+--theme=./my-theme.scss
+--theme=/full/path/to/my-theme.scss
+```
