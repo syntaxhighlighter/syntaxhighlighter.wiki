@@ -4,6 +4,8 @@
 
 SyntaxHighlighter v4 is fully compatible with v3 brushes. You can bundle v3 brushes by passing them to the `--brushes`. Alternatively if you use `--compat` option to build `syntaxhighlighter.js` as described in the [[Building]] guide, you can simply drop v3 brushes on the page using `<script/>` tags, like in the good old days.
 
+You no longer need to call `SyntaxHighlighter.all()`. It's executed automatically on `DOMContentLoaded` event.
+
 # Long Version
 
 ## v3 vs v4
@@ -16,7 +18,7 @@ A typical v3 brush looks like this:
 ;(function()
 {
   // CommonJS
-  SyntaxHighlighter = SyntaxHighlighter || (typeof require !== 'undefined'? require('shCore').SyntaxHighlighter : null);
+  SyntaxHighlighter = SyntaxHighlighter || (typeof require !== 'undefined' ? require('shCore').SyntaxHighlighter : null);
 
   function Brush()
   {
