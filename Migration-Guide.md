@@ -6,7 +6,7 @@ SyntaxHighlighter v4 is fully compatible with v3 brushes. You can bundle v3 brus
 
 # Long Version
 
-## v4 vs v3
+## v3 vs v4
 
 The brush format has barely changed from v3 to v4. Since we are using proper bundling in v4 instead of concatenation in v3, all brushes are now CommonJS compatible out of the box.
 
@@ -66,4 +66,4 @@ IF SRC CONTAINS `require('shCore').SyntaxHighlighter`
 
 ## Loading v3 Brushes
 
-Loading v3 brushes via `<script/>` tags is enabled by passing the `--compat` flag to the `gulp build` command.
+Loading v3 brushes via `<script/>` tags is enabled by passing the `--compat` flag to the `gulp build` command. Compatibility  mode exposes two global variables on the `window` object: `SyntaxHighlighter` and `XRegExp`.
