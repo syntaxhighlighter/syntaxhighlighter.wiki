@@ -4,7 +4,8 @@
 
 To get SyntaxHighlighter to work on you page, you need to do the following:
 
-TBD
+1. Following the [[Building]] instructions to assemble your own `syntaxhighlighter.js`
+1. Drop it on the page using a `<script src="syntaxhighlighter.js" />` tag or follow the [[CommonJS]] usage instructions
 
 ### `<pre />` method
 
@@ -32,27 +33,23 @@ function foo()
 
 ### `<script />` method
 
-The benefit of this method is ability to place virtually anything inside the CDATA **without having to escape anything***, so this allows for a straight ‘cut and paste’ experience from your favorite text editor.
+The benefit of this method is ability to place virtually anything inside the CDATA **without having to escape anything***, so this allows for a straight 'cut and paste' experience from your favorite text editor.
 
 :grinning: **ADVANTAGES** :grinning:
 
-Doesn’t require escaping of the right angle bracket*.
+Doesn’t require escaping of the right angle bracket.
 
 :weary: **PROBLEMS** :weary:
 
-1.  No fallback, `<script/>` tag is stripped out by most RSS readers, so if you are using SyntaxHighlighter on a blog, you are better off with the `<pre />` method.
-2.  If you include a closing script tag, eg `</script>`, even inside CDATA block, most browsers will incorrectly close `<script type="syntaxhighlighter">` tag prematurely.
+1.  No fallback, `<script />` tag is stripped out by most RSS readers, so if you are using SyntaxHighlighter on a blog, you are better off with the `<pre />` method.
+2.  If you include a closing script tag, eg `</script>`, even inside CDATA block, most browsers will incorrectly close `<script type="text/syntaxhighlighter">` tag prematurely.
 
-**This feature is new in 2.1** SyntaxHighlighter looks for `<script type="syntaxhighlighter" />` which have a specially formatted `class` attribute. The format of the attribute is the same as the CSS `style` attribute. The only required parameter is `brush` (see [configuration](configuration/)), which should be set to as one of the [brush aliases](brushes.html).
+SyntaxHighlighter looks for `<script type="syntaxhighlighter" />` which have a specially formatted `class` attribute. The format of the attribute is the same as the CSS `style` attribute. The only required parameter is `brush` (see [[Usage]] for detailed instructions).
 
 Here’s an example (**Please note necessary CDATA tag**):
 
-
 ```html
-<script type="syntaxhighlighter" class="brush: js"><![CDATA[
-  /**
-   * SyntaxHighlighter
-   */
+<script type="text/syntaxhighlighter" class="brush: js"><![CDATA[
   function foo()
   {
       if (counter <= 10)
