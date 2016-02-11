@@ -68,4 +68,4 @@ IF SRC CONTAINS `require('shCore').SyntaxHighlighter`
 
 ## Loading v3 Brushes
 
-Loading v3 brushes via `<script/>` tags is enabled by passing the `--compat` flag to the `gulp build` command. Compatibility  mode exposes two global variables on the `window` object: `SyntaxHighlighter` and `XRegExp`.
+Loading v3 brushes via `<script/>` tags is enabled by passing the `--compat` flag to the `gulp build` command. Compatibility  mode exposes two global variables on the `window` object: `SyntaxHighlighter` and `XRegExp` (but not if `window.XRegExp` is already defined).
