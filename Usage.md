@@ -1,1 +1,37 @@
 **These instructions apply to v4 and up. If you are looking for instructions for older version, please see the [original manual](http://alexgorbatchev.com/SyntaxHighlighter).**
+
+<div id="content">
+
+### Basic Steps
+
+To get SyntaxHighlighter to work on you page, you need to do the following:
+
+TBD
+
+### <pre /> method
+
+:grinning: **ADVANTAGES:** Works everywhere, graceful fallback if there are script problems, shows up in all RSS readers as regular `<pre />`
+
+:weary: **PROBLEMS:** Major issue with this method is that all right angle brackets **must be HTML escaped**, eg all `<` must be replaced with `&lt;` This will ensure correct rendering.
+
+SyntaxHighlighter looks for `<pre />` tags which have a specially formatted `class` attribute. The format of the attribute is the same as the CSS `style` attribute. The only required parameter is `brush` (see [configuration](configuration/)), which should be set as one of the [brush aliases](brushes/).
+
+Here’s an example:
+
+
+### <script /> method
+
+The benefit of this method is ability to place virtually anything inside the CDATA **without having to escape anything***, so this allows for a straight ‘cut and paste’ experience from your favorite text editor.
+
+:grinning: **ADVANTAGES:** Doesn’t require escaping of the right angle bracket*.
+
+:weary: **PROBLEMS:**
+
+1.  No fallback, `<script/>` tag is stripped out by most RSS readers, so if you are using SyntaxHighlighter on a blog, you are better off with the `<pre />` method.
+2.  If you include a closing script tag, eg `</script>`, even inside CDATA block, most browsers will incorrectly close `<script type="syntaxhighlighter">` tag prematurely.
+
+**This feature is new in 2.1** SyntaxHighlighter looks for `<script type="syntaxhighlighter" />` which have a specially formatted `class` attribute. The format of the attribute is the same as the CSS `style` attribute. The only required parameter is `brush` (see [configuration](configuration/)), which should be set to as one of the [brush aliases](brushes.html).
+
+Here’s an example (**Please note necessary CDATA tag**):
+
+TBD
