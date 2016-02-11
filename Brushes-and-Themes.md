@@ -1,0 +1,1 @@
+make list of own and external brushes
