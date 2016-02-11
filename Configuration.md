@@ -18,7 +18,6 @@ syntaxhighlighterConfig = {
 Alternatively you can pass the same options to each element you want to configure. You have to use `dash-case`, for example:
 
 ```html
-<script src="syntaxhighlighter.js"></script>
 <pre class="brush: php; auto-links: false">
   /** https://github.com/syntaxhighlighter */
   echo("https://github.com/syntaxhighlighter");
