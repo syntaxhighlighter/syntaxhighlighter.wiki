@@ -1,14 +1,12 @@
 **These instructions apply to v4 and up. If you are looking for instructions for older version, please see the [original manual](http://alexgorbatchev.com/SyntaxHighlighter).**
 
-<div id="content">
-
 ### Basic Steps
 
 To get SyntaxHighlighter to work on you page, you need to do the following:
 
 TBD
 
-### <pre /> method
+### `<pre />` method
 
 :grinning: **ADVANTAGES:** Works everywhere, graceful fallback if there are script problems, shows up in all RSS readers as regular `<pre />`
 
@@ -19,7 +17,7 @@ SyntaxHighlighter looks for `<pre />` tags which have a specially formatted `cla
 Here’s an example:
 
 
-### <script /> method
+### `<script />` method
 
 The benefit of this method is ability to place virtually anything inside the CDATA **without having to escape anything***, so this allows for a straight ‘cut and paste’ experience from your favorite text editor.
 
