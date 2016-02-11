@@ -49,6 +49,8 @@ SyntaxHighlighter looks for `<script type="syntaxhighlighter" />` which have a s
 Here’s an example (**Please note necessary CDATA tag**):
 
 ```html
+<script type="text/javascript" src="syntaxhighlighter.js"></script>
+
 <script type="text/syntaxhighlighter" class="brush: js"><![CDATA[
   function foo()
   {
