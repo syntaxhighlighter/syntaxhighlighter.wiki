@@ -14,7 +14,7 @@ syntaxhighlighterConfig = {
 # Options
 
 * `autoLinks` (Default `true`) - Allows you to turn detection of links in the highlighted element on and off. If the option is turned off, URLs won’t be clickable.
-* `className` (Default ``) - Allows you to add a custom class (or multiple classes) to every highlighter element that will be created on the page.
+* `className` (Default `null`) - Allows you to add a custom class (or multiple classes) to every highlighter element that will be created on the page.
 * `firstLine` (Default `1`) - Allows you to change the first (starting) line number.
 * `gutter` (Default `true`) - Allows you to turn gutter with line numbers on and off.
 * `highlight`(Default `null`) - Allows you to highlight one or more lines to focus user’s attention. When specifying as a parameter, you have to pass an array looking value, like [1, 2, 3] or just an number for a single line. If you are changing SyntaxHighlighter.defaults['highlight'], you can pass a number or an array of numbers.
