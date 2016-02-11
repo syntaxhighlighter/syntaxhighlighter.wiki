@@ -1,5 +1,7 @@
 **These instructions apply to v4 and up. If you are looking for instructions for older version, please see the [original manual](http://alexgorbatchev.com/SyntaxHighlighter).**
 
+# Global Configuration
+
 You can configure all instance of SyntaxHighlighter on the page via a global variable `syntaxhighlighterConfig`. For example:
 
 ```html
@@ -9,6 +11,18 @@ syntaxhighlighterConfig = {
   className: 'custom-class-name'
 };
 </script>
+```
+
+# Per Element Configuration
+
+Alternatively you can pass the same options to each element you want to configure. You have to use `dash-case`, for example:
+
+```html
+<script src="syntaxhighlighter.js"></script>
+<pre class="brush: php; auto-links: false">
+  /** https://github.com/syntaxhighlighter */
+  echo("https://github.com/syntaxhighlighter");
+</pre>
 ```
 
 # Options
