@@ -15,11 +15,13 @@ syntaxhighlighterConfig = {
 
 # Per Element Configuration
 
-Alternatively you can pass the same options to each element you want to configure. You have to use `dash-case`, for example:
+Alternatively you can pass the same options to each element you want to configure. Key/value pairs are specified in the format similar to CSS and you have to use `dash-case`. Why not use `data-attributes` you might be wondering? That was not a thing in 2004 (when [#114](https://github.com/syntaxhighlighter/syntaxhighlighter/issues/114) lands, it will be supported, PR welcome!)
 
 ```html
-<pre class="brush: php; auto-links: false">
-  /** https://github.com/syntaxhighlighter */
+<pre class="brush: php; auto-links: false; first-line: 10; highlight: [2, 4]">
+  /**
+    * https://github.com/syntaxhighlighter
+    */
   echo("https://github.com/syntaxhighlighter");
 </pre>
 ```
