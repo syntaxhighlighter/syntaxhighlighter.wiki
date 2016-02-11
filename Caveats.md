@@ -19,4 +19,20 @@ If the answer is yes, please don't file another [html escape](https://github.com
 
 If you are using `<pre />` tags, unfortunately you have to replace all `<` characters with `&lt;`, otherwise browsers think you have unclosed HTML tags.
 
+Your actual HTML code should be:
+
+```html
+<pre class="brush: java">
+Map&lt;String, String> v = new HashMap&lt;String, String>();
+</pre>
+```
+
+or use the `<script />` tag instead:
+
+```html
+<script type="text/syntaxhighlighter" class="brush: java"><![CDATA[
+Map<String, String> v = new HashMap<String, String>();
+]]></script>
+```
+
 Please see [[Usage]] for more details on the subject.
