@@ -44,7 +44,7 @@ Doesn’t require escaping of the right angle bracket.
 1.  No fallback, `<script />` tag is stripped out by most RSS readers, so if you are using SyntaxHighlighter on a blog, you are better off with the `<pre />` method.
 2.  If you include a closing script tag, eg `</script>`, even inside CDATA block, most browsers will incorrectly close `<script type="text/syntaxhighlighter">` tag prematurely.
 
-SyntaxHighlighter looks for `<script type="syntaxhighlighter" />` which have a specially formatted `class` attribute. The format of the attribute is the same as the CSS `style` attribute. The only required parameter is `brush` (see [[Usage]] for detailed instructions).
+SyntaxHighlighter looks for `<script type="syntaxhighlighter" />` which have a specially formatted `class` attribute. The format of the attribute is the same as the CSS `style` attribute. The only required parameter is `brush`.
 
 Here’s an example (**Please note necessary CDATA tag**):
 
