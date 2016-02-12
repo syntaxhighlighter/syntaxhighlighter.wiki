@@ -2,7 +2,7 @@
 
 # Brush API
 
-Every SyntaxHighlighter brush extends `BaseBrush` class defined in [brush-base](https://github.com/syntaxhighlighter/brush-base). See [[Creating a Brush]] if you want to create a custom brush.
+Every SyntaxHighlighter brush extends `BaseBrush` class defined in [brush-base](https://github.com/syntaxhighlighter/brush-base). See [[Making a Brush]] if you want to create a custom brush.
 
 * `getKeywords(str)`
 
