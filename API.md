@@ -9,3 +9,14 @@ Every SyntaxHighlighter brush extends `BaseBrush` class defined in [brush-base](
 * `forHtmlScript(regexGroup)`
 
 * `getHtml(code, params = {})`
+
+# SyntaxHighlighter API
+
+`syntaxhighlighter` module exposes these methods:
+
+* `default` (aka `SyntaxHighlighter`)
+  * `highlight(params = {}, element = null)`
+
+* `registerBrush(BrushClass)`
+
+* `clearRegisteredBrushes()`
