@@ -4,7 +4,7 @@ SyntaxHighlighter exposes CommonJS API.
 
 # Using a Brush
 
-This works in the browser and in Node.js.
+This works in the browser and in Node.js. See the [[API]] for more details.
 
 ```js
 import PhpBrush from 'brush-php';
@@ -15,7 +15,7 @@ const html = brush.getHtml('/* hello foo bar world! /*', {gutter: false});
 
 # Using SyntaxHighlighter
 
-This only works in the browser.
+This only works in the browser. See the [[API]] for more details.
 
 ```js
 import SyntaxHighlighter, {registerBrush} from 'syntaxhighlighter';
