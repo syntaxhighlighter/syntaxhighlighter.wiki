@@ -55,3 +55,15 @@ export default class Brush extends BrushBase {
   }
 }
 ```
+
+# Step 3
+
+Update `sample.txt` with a decent code sample that includes all of the features that you are highlighting. This is very important!
+
+# Step 4
+
+Update `package.json` fields, please keep the `name` field in the `brush-...` format.
+
+# Step 5
+
+Run `npm publish` and let everyone know about it!
