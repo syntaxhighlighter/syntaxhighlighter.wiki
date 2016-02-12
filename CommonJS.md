@@ -10,7 +10,7 @@ This works in the browser and in Node.js.
 import PhpBrush from 'brush-php';
 
 const brush = new PhpBrush();
-const html = brush.getHtml('/* hello foo bar world! /*');
+const html = brush.getHtml('/* hello foo bar world! /*', {gutter: false});
 ```
 
 # Using SyntaxHighlighter
@@ -22,5 +22,5 @@ import SyntaxHighlighter, {registerBrush} from 'syntaxhighlighter';
 import PhpBrush from 'brush-php';
 
 registerBrush(PhpBrush);
-SyntaxHighlighter.highlight();
+SyntaxHighlighter.highlight({gutter: false});
 ```
