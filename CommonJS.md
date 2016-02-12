@@ -1,3 +1,26 @@
 **These instructions apply to v4 and up. If you are looking for instructions for older version, please see the [original manual](http://alexgorbatchev.com/SyntaxHighlighter).**
 
-TDB
+SyntaxHighlighter exposes CommonJS API.
+
+# Using a Brush
+
+This works in the browser and in Node.js.
+
+```js
+import PhpBrush from 'brush-php';
+
+const brush = new PhpBrush();
+const html = brush.getHtml('/* hello foo bar world! /*');
+```
+
+# Using SyntaxHighlighter
+
+This only works in the browser.
+
+```js
+import SyntaxHighlighter, {registerBrush} from 'syntaxhighlighter';
+import PhpBrush from 'brush-php';
+
+registerBrush(PhpBrush);
+SyntaxHighlighter.highlight();
+```
