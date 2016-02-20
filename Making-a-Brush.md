@@ -1,5 +1,7 @@
 **These instructions apply to v4 and up. If you are looking for instructions for older version, please see the [original manual](http://alexgorbatchev.com/SyntaxHighlighter).**
 
+:moneybag: :moneybag: :moneybag: **Please [click here to donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2930402) and just like they say on TV – give generously! It motivates me to keep working on this (12 years now and counting).**
+
 Developing a custom brush allows you to easily extend SyntaxHighlighter to support the syntax that isn't [[currently available|Brushes and Themes]]. This process is rather simple and consists of 4 parts:
 
 # Step 1
