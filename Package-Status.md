@@ -1,3 +1,5 @@
+:moneybag: :moneybag: :moneybag: **Please [click here to donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2930402) and just like they say on TV – give generously! It motivates me to keep working on this (12 years now and counting).**
+
 | Package | Build | DLs | Version |
 |---------|-------|-----|---------|
 | [brush-applescript](https://github.com/syntaxhighlighter/brush-applescript) | [![Build Status](https://travis-ci.org/syntaxhighlighter/brush-applescript.svg)](https://travis-ci.org/syntaxhighlighter/brush-applescript) | ![Downloads](https://img.shields.io/npm/dm/brush-applescript.svg) | ![Version](https://img.shields.io/npm/v/brush-applescript.svg) |
