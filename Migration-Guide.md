@@ -1,5 +1,7 @@
 **These instructions apply to v4 and up. If you are looking for instructions for older version, please see the [original manual](http://alexgorbatchev.com/SyntaxHighlighter).**
 
+:moneybag: :moneybag: :moneybag: **Please [click here to donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2930402) and just like they say on TV – give generously! It motivates me to keep working on this (12 years now and counting).**
+
 # Short Version
 
 SyntaxHighlighter v4 is fully compatible with v3 brushes. You can bundle v3 brushes by passing them to the `--brushes`. Alternatively if you use `--compat` option to build `syntaxhighlighter.js` as described in the [[Building]] guide, you can simply drop v3 brushes on the page using `<script/>` tags, like in the good old days.
