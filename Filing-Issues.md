@@ -1,1 +1,3 @@
+:moneybag: :moneybag: :moneybag: **Please [click here to donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2930402) and just like they say on TV – give generously! It motivates me to keep working on this (12 years now and counting).**
+
 When filing an issue, please take care to find the right repository in [the project](https://github.com/syntaxhighlighter). If you have an issue with a specific brush, please find it and create an issue in the appropriate repository. This makes my life so much easier to triage and manage.
