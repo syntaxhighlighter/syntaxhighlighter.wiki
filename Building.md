@@ -34,7 +34,7 @@ Available tasks
 
 # Building `syntaxhighlighter.js`
 
-**Use the `guild build` command to make custom builds.**
+**Use the `gulp build` command to make custom builds.**
 
 ```
 $ gulp build --help
