@@ -9,7 +9,7 @@ Developing a custom brush allows you to easily extend SyntaxHighlighter to suppo
 The best way to make a new brush is to start by cloning an existing one.
 
 ```
-$ git clone https://github.com/syntaxhighlighter/brush-php
+$ git clone https://github.com/syntaxhighlighter/brush-javascript
 $ cd brush-javascript
 $ npm install
 $ npm test
