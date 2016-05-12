@@ -34,7 +34,7 @@ Available tasks
 
 # Building `syntaxhighlighter.js`
 
-**Use the `gulp build` command to make custom builds.**
+By running `gulp build` you will make `syntaxhighlighter.js`, `theme.css`, and associated files. Note that the options `--brushes` and `--theme` **do not** have default values. If you will not specify them, you will get a script that doesn't do any syntax highlighting on its own, and you will not get the CSS file.
 
 ```
 $ gulp build --help
