@@ -36,6 +36,9 @@
 
 **Please contribute**
 
+* [LaTeX](https://github.com/ErikWegner/brush-latex)
+* [Yaml](https://github.com/ErikWegner/brush-yaml)
+
 # "Official" Themes
 
 * [Default](https://github.com/syntaxhighlighter/theme-default)
