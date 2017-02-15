@@ -15,7 +15,7 @@ $ npm install
 There's a small number of build commands that is available:
 
 ```
-$ gulp --help
+$ ./node_modules/gulp/bin/gulp.js --help
 
 Usage
   gulp [TASK] [OPTIONS...]
@@ -30,14 +30,14 @@ Available tasks
   setup-project:unlink-repos-from-node_modules  Unlinks every cloned repository from `./node_modules`
 ```
 
-**Use the `gulp setup-project` command to set up the project.** This will clone ALL of the repositories from [[https://github.com/syntaxhighlighter]] and place them into the `repos` subfolder. You are now ready to build your own distribution file.
+**Use the `./node_modules/gulp/bin/gulp.js setup-project` command to set up the project.** This will clone ALL of the repositories from [[https://github.com/syntaxhighlighter]] and place them into the `repos` subfolder. You are now ready to build your own distribution file.
 
 # Building `syntaxhighlighter.js`
 
-By running `gulp build` you will make `syntaxhighlighter.js`, `theme.css`, and associated files. Note that the options `--brushes` and `--theme` **do not** have default values. If you will not specify them, you will get a script that doesn't do any syntax highlighting on its own, and you will not get the CSS file.
+By running `./node_modules/gulp/bin/gulp.js build` you will make `syntaxhighlighter.js`, `theme.css`, and associated files. Note that the options `--brushes` and `--theme` **do not** have default values. If you will not specify them, you will get a script that doesn't do any syntax highlighting on its own, and you will not get the CSS file.
 
 ```
-$ gulp build --help
+$ ./node_modules/gulp/bin/gulp.js build --help
 
 Options:
   --brushes  Comma separated list of brush names or paths to be bundled.
