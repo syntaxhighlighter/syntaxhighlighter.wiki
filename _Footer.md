@@ -1,1 +1,1 @@
-大大
+`const add = (a, b) => a + b`
