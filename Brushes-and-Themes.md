@@ -36,6 +36,7 @@
 
 **Please contribute**
 
+* [BoxLang](https://github.com/ortus-boxlang/brush-boxlang)
 * [LaTeX](https://github.com/ErikWegner/brush-latex)
 * [Yaml](https://github.com/ErikWegner/brush-yaml)
 * 1C:Enterprise brushes [bsl](https://github.com/leoniv/brush-bsl) and [sdbl](https://github.com/leoniv/brush-sdbl) 
